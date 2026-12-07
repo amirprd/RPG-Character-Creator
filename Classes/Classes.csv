@@ -1,0 +1,7 @@
+Name,Description,Vitality,Strength,Agility,Intelligence,Wisdom,Charisma
+Warrior,Excels in vitality and strength.,5,5,0,0,0,0
+Rogue,Excels in agility and charisma.,0,0,5,0,0,5
+Barbarian,Relies on raw strength and agility.,0,5,5,0,0,0
+Wizard,Masters of intelligence and wisdom.,0,0,0,5,5,0
+Cleric,Combines vitality with spiritual wisdom.,5,0,0,0,5,0
+Warlock,Draws power from wisdom and charisma.,0,0,0,0,5,5

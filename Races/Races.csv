@@ -1,0 +1,7 @@
+Name,Description,Vitality,Strength,Agility,Intelligence,Wisdom,Charisma
+Human,Balanced and adaptable.,10,10,10,10,10,10
+Elf,Agile and intelligent but physically weaker.,8,8,12,12,10,10
+Dwarf,Tough and strong but less agile.,12,12,7,10,10,9
+Orc,Powerful and resilient but less scholarly.,14,14,10,7,8,7
+Celestial,Wise and charismatic touched by divinity.,10,8,8,10,12,12
+Infernal,Strong and intelligent with infernal origins.,8,13,8,13,8,10
